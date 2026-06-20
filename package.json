@@ -1,0 +1,23 @@
+{
+  "name": "tender-agent",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@mendable/firecrawl-js": "^4.28.2",
+    "@openrouter/agent": "^0.7.2",
+    "@slack/bolt": "^4.7.3",
+    "@types/node": "^26.0.0",
+    "@types/node-cron": "^3.0.11",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.4.1",
+    "postgres": "^3.4.9",
+    "zod": "^4.4.3"
+  }
+}
